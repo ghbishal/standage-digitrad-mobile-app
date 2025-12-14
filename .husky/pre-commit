@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+# Go to project root
+cd "$(dirname "$0")/.."
+
+# Run lint-staged (eslint + prettier)
+pnpm exec lint-staged --concurrent false || exit 1
+
+# Run full type check after formatting/linting
+pnpm check-types || exit 1

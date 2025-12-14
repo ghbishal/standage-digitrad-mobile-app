@@ -1,0 +1,15 @@
+{
+	"common": {
+		"login": "Login",
+		"menu_user": "User Menu",
+		"user_settings": "User Settings",
+		"company_settings": "Company Settings",
+		"menu_logout": "Logout"
+	},
+	"appFilter": {
+		"all": "All Apps",
+		"boueki": "Boueki",
+		"support": "Support",
+		"elematec": "Elematec"
+	}
+}

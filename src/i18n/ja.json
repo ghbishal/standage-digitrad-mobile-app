@@ -1,0 +1,15 @@
+{
+	"common": {
+		"login": "ログイン",
+		"menu_user": "ユーザーメニュー",
+		"user_settings": "ユーザー設定",
+		"company_settings": "会社設定",
+		"menu_logout": "ログアウト"
+	},
+	"appFilter": {
+		"all": "すべてのアプリ",
+		"boueki": "貿易",
+		"support": "サポート",
+		"elematec": "エレマテック"
+	}
+}

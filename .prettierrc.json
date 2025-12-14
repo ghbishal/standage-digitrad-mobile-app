@@ -1,0 +1,11 @@
+{
+	"semi": false,
+	"singleQuote": true,
+	"bracketSameLine": false,
+	"arrowParens": "avoid",
+	"trailingComma": "none",
+	"jsxSingleQuote": true,
+	"useTabs": true,
+	"endOfLine": "auto",
+	"plugins": ["prettier-plugin-tailwindcss"]
+}
